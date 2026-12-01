@@ -36,6 +36,13 @@ export class QuickLinksCommand extends Command {
       help: "Get a link to the directions for configuring Emacs",
     },
     {
+      name: "extensions",
+      response: `**Extensions are planned.** Follow [issue #16223](<https://github.com/LadybirdBrowser/ladybird/issues/16223>) for updates on progress.
+
+And keep in mind **rule 9**: Before asking, do a search both here in Discord and in the GitHub issue tracker, to see if your question has already been asked (and answered).`,
+      help: "Explain the plans for browser-extension support",
+    },
+    {
       name: "getinvolved",
       response: `Help Ladybird with bug reports, testing, technical feedback, and design or standards discussion: <${this.ladybirdRepository}/CONTRIBUTING.md>`,
       help: "Learn how to get involved with Ladybird",
